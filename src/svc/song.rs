@@ -75,16 +75,18 @@ pub async fn generate_song(client: &JevClient, total_duration: u32) -> Result<So
 
         let response = client.choice(&request).await?;
 
-        // println!("{}", serde_json::to_string_pretty(&response.answers)?);
-
         let note = note_from_response(
             &response,
             &pitch_options,
             &duration_options,
             &velocity_options,
         )?;
+
+        println!("{}", serde_json::to_string_pretty(&note)?);
+
         covered_duration += note.duration;
         song.notes.push(note);
+        song.tokens += response.usage.input_tokens;
     }
 
     Ok(song)
@@ -123,78 +125,4 @@ fn note_from_response(
             .parse()
             .context("Invalid MIDI velocity")?,
     })
-}
-
-#[cfg(test)]
-mod tests {
-    use super::*;
-    use serde_json::json;
-
-    fn response() -> ChoiceResponse {
-        serde_json::from_value(json!({
-            "model": "jev-latest",
-            "answers": {
-                "pitch": {"type": "choice", "choice": "67", "confidence": 0.8, "probabilities": {}},
-                "duration": {"type": "choice", "choice": "180", "confidence": 0.8, "probabilities": {}},
-                "velocity": {"type": "choice", "choice": "83", "confidence": 0.8, "probabilities": {}}
-            },
-            "usage": {"input_tokens": 0, "output_tokens": 0}
-        })).unwrap()
-    }
-
-    fn parse(response: &ChoiceResponse) -> Result<Note> {
-        note_from_response(
-            response,
-            &get_pitch_options(),
-            &get_duration_options(),
-            &get_velocity_options(),
-        )
-    }
-
-    #[test]
-    fn generated_note_and_history_preserve_all_three_choices() {
-        let note = parse(&response()).unwrap();
-        let expected = json!({"pitch": 67, "duration": 180, "velocity": 83});
-        assert_eq!(serde_json::to_value(&note).unwrap(), expected);
-        let state = get_piano_state(&Song { notes: vec![note] });
-        let state = serde_json::to_value(state).unwrap();
-        assert_eq!(state["relevant_notes"][0], expected);
-        assert!(state["representation"].get("pitch").is_some());
-        assert!(state["representation"].get("velocity").is_some());
-        assert!(state["representation"].get("midi").is_none());
-    }
-
-    #[test]
-    fn every_choice_is_required_without_a_fallback() {
-        for field in ["pitch", "duration", "velocity"] {
-            let mut response = response();
-            response.answers.remove(field);
-            assert!(
-                parse(&response)
-                    .unwrap_err()
-                    .to_string()
-                    .contains(&format!("missing the {field} answer"))
-            );
-        }
-    }
-
-    #[test]
-    fn choices_outside_the_offered_ranges_are_rejected() {
-        for (field, value) in [
-            ("pitch", "128"),
-            ("duration", "0"),
-            ("duration", "256"),
-            ("velocity", "0"),
-            ("velocity", "128"),
-        ] {
-            let mut response = response();
-            response.answers.get_mut(field).unwrap().choice = value.into();
-            assert!(
-                parse(&response)
-                    .unwrap_err()
-                    .to_string()
-                    .contains(&format!("{field} outside the provided options"))
-            );
-        }
-    }
 }

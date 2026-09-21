@@ -2,7 +2,7 @@ use serde::{Deserialize, Serialize};
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Note {
-    pub pitch: u8,
+    pub pitch: i32,
     pub duration: u32,
-    pub velocity: u8,
+    pub velocity: i32,
 }
