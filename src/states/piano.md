@@ -1,8 +1,8 @@
 # Piano continuation
 
-Choose one next pitch and duration that develop the musical idea in the recent
+Choose one next pitch, duration, and velocity that develop the musical idea in the recent
 notes through purposeful repetition and variation. The most frequent recent
-value is not automatically the best next choice. Treat both choices as one
+value is not automatically the best next choice. Treat all three choices as one
 event. Follow the provided options and representation; do not invent additional
 output fields.
 
@@ -17,6 +17,17 @@ are consecutive, so each duration also determines when the following note
 begins. A piano-roll note's horizontal length represents its duration. An
 arpeggio or rolled chord presents chord tones successively; in this sequential
 format its total span is the sum of its note durations, without overlap.
+
+## Touch and dynamics
+
+Velocity is attack strength, from 1 to 127; higher values mean stronger attacks,
+with the audible result depending on the instrument. Zero means note-off and
+is not an available attack. Velocity changes neither pitch nor duration.
+Shape a phrase with purposeful emphasis: build toward a target, accent an
+important arrival, or soften a release. Use recent velocities to maintain or
+develop that contour. Repeated strength can support an even passage; variation
+should serve the phrase rather than random fluctuations or automatic alternation.
+A higher pitch or longer duration does not inherently require a stronger attack.
 
 ## Rhythm
 
@@ -80,7 +91,7 @@ This is a generation objective to escape a stuck loop, not a universal ban on
 repeated notes. Otherwise retain enough continuity for variation to make sense.
 Do not assume remembered earlier
 sections or a known song ending. With empty history, decide the opening pitch,
-duration, register, and musical direction yourself.
+duration, velocity, register, and musical direction yourself.
 
-Only pitch and duration are available: no chords, overlaps, rests, velocity, or
+Only pitch, duration, and velocity are available: no chords, overlaps, rests, or
 pedal. Choose a coherent local continuation within those limits.

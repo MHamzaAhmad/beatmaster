@@ -21,15 +21,17 @@ impl State {
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Representation {
-    pub midi: String,
-    pub duration_ms: String,
+    pub pitch: String,
+    pub duration: String,
+    pub velocity: String,
 }
 
 impl Default for Representation {
     fn default() -> Self {
         Self {
-            midi: "MIDI pitch number (0–127); middle C is 60; each +1 is semitone.".into(),
-            duration_ms: "Duration of this note in milliseconds.".into(),
+            pitch: "MIDI pitch number (0–127); middle C is 60; each +1 is semitone.".into(),
+            duration: "Duration of this note in milliseconds.".into(),
+            velocity: "MIDI attack velocity (1–127): how strongly the note is played. Higher means a stronger attack; perceived loudness depends on the instrument. Zero is excluded because MIDI note-on velocity 0 means note-off.".into(),
         }
     }
 }
