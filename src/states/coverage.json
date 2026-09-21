@@ -1,0 +1,353 @@
+{
+  "state_version": "0.3",
+  "total_files": 1276,
+  "reviewed_files": [
+    {
+      "metadata_row": 715,
+      "file": "2009/MIDI-Unprocessed_06_R1_2009_03-07_ORIG_MID--AUDIO_06_R1_2009_06_R1_2009_04_WAV.midi",
+      "sha256": "f0bd0afd780920c2795ad3e4b59c1de7d4e42cb93f7e3d413fb0a56b39fcc66c"
+    },
+    {
+      "metadata_row": 555,
+      "file": "2013/ORIG-MIDI_02_7_6_13_Group__MID--AUDIO_06_R1_2013_wav--3.midi",
+      "sha256": "3c5d3ad242576c098e7347acab11fd72bf049824814df6dbaeb9ea9d89aa2a56"
+    },
+    {
+      "metadata_row": 45,
+      "file": "2008/MIDI-Unprocessed_07_R3_2008_01-05_ORIG_MID--AUDIO_07_R3_2008_wav--4.midi",
+      "sha256": "90d67328ede0b03ef21bf9f8853182c7d12d6143166036d65f73e13b41cb9592"
+    },
+    {
+      "metadata_row": 496,
+      "file": "2011/MIDI-Unprocessed_06_R1_2011_MID--AUDIO_R1-D2_17_Track17_wav.midi",
+      "sha256": "b63da1ae5144b56a2dd566763fc87b989d63ef81409fbdf9ed8e66c4fab15db2"
+    },
+    {
+      "metadata_row": 76,
+      "file": "2014/MIDI-UNPROCESSED_06-08_R1_2014_MID--AUDIO_07_R1_2014_wav--5.midi",
+      "sha256": "99c7519903bbd01a89d384b50f3020749ea01d538b22f02e8cf45deed760382f"
+    },
+    {
+      "metadata_row": 391,
+      "file": "2009/MIDI-Unprocessed_09_R2_2009_01_ORIG_MID--AUDIO_09_R2_2009_09_R2_2009_04_WAV.midi",
+      "sha256": "47012a87e20894de3082194534537a12222adc2d37fde2c4b7bd98b209a325ed"
+    },
+    {
+      "metadata_row": 160,
+      "file": "2014/MIDI-UNPROCESSED_09-10_R1_2014_MID--AUDIO_09_R1_2014_wav--2.midi",
+      "sha256": "d4208e4aa9f0fd4fef7d0ab5a1bc80574fe1d10fbe03fbde30f3f8bf22e6aa61"
+    },
+    {
+      "metadata_row": 94,
+      "file": "2014/MIDI-UNPROCESSED_01-03_R1_2014_MID--AUDIO_01_R1_2014_wav--2.midi",
+      "sha256": "89c1053b1098361248777b2c33947965cdaafe743da59b865c258bcb2026b803"
+    },
+    {
+      "metadata_row": 323,
+      "file": "2008/MIDI-Unprocessed_02_R2_2008_01-05_ORIG_MID--AUDIO_02_R2_2008_wav--1.midi",
+      "sha256": "4f5e39a60c225fa91e130e7beb7e88a3dd97d3f7c6b1db1eb37538f00cf2cf42"
+    },
+    {
+      "metadata_row": 779,
+      "file": "2008/MIDI-Unprocessed_17_R1_2008_01-04_ORIG_MID--AUDIO_17_R1_2008_wav--1.midi",
+      "sha256": "ff3473a5f7ef04d007fbeb9b6cb4ea44899e931b0da9edfacaa5c725d7971772"
+    },
+    {
+      "metadata_row": 717,
+      "file": "2018/MIDI-Unprocessed_Recital5-7_MID--AUDIO_06_R1_2018_wav--1.midi",
+      "sha256": "d0523b50cb43bc6a9be86a7b1951d6788684106a5174e0663d024fe3f2b01e48"
+    },
+    {
+      "metadata_row": 386,
+      "file": "2006/MIDI-Unprocessed_23_R2_2006_01_ORIG_MID--AUDIO_23_R2_2006_04_Track04_wav.midi",
+      "sha256": "7ae729e7cf46f32de4ce67f3e6632a42bda3ef6897329974e621964f49ba2322"
+    },
+    {
+      "metadata_row": 679,
+      "file": "2018/MIDI-Unprocessed_Chamber5_MID--AUDIO_18_R3_2018_wav--1.midi",
+      "sha256": "affaca52ffd1314df4ed2db5f66a147e05dabe49f6d90edac36046fe4d17a570"
+    },
+    {
+      "metadata_row": 671,
+      "file": "2006/MIDI-Unprocessed_07_R1_2006_01-04_ORIG_MID--AUDIO_07_R1_2006_03_Track03_wav.midi",
+      "sha256": "ec9209efd6ea173fb500cc16c753c5aa56396f9301091e8a8c6b5291de10bc05"
+    },
+    {
+      "metadata_row": 145,
+      "file": "2011/MIDI-Unprocessed_04_R3_2011_MID--AUDIO_R3-D2_04_Track04_wav.midi",
+      "sha256": "adf852a3cf839fac7692550bc55c89596ba29f116eec9930bc04bd49810bc5a9"
+    },
+    {
+      "metadata_row": 735,
+      "file": "2004/MIDI-Unprocessed_SMF_17_R1_2004_01-02_ORIG_MID--AUDIO_20_R2_2004_02_Track02_wav.midi",
+      "sha256": "6d2751a3b44915e4c7218e99ddf0ff879d3992da06482909eafb8601f389b7b5"
+    },
+    {
+      "metadata_row": 589,
+      "file": "2011/MIDI-Unprocessed_17_R1_2011_MID--AUDIO_R1-D7_04_Track04_wav.midi",
+      "sha256": "5e60b498ce38d9afd281bc519fbf310fe2b730a883743361434322408794c135"
+    },
+    {
+      "metadata_row": 143,
+      "file": "2013/ORIG-MIDI_03_7_10_13_Group_MID--AUDIO_18_R3_2013_wav--3.midi",
+      "sha256": "716fd6a6dcb01ee17f0218271c2c3ef9f4bdecd1924e1d3a2ae91df3486b97e1"
+    },
+    {
+      "metadata_row": 833,
+      "file": "2015/MIDI-Unprocessed_R1_D2-21-22_mid--AUDIO-from_mp3_21_R1_2015_wav--1.midi",
+      "sha256": "d170ea002d9f60d0dd3daeb829220229f19f707243c36bc51dc87a3387749dad"
+    },
+    {
+      "metadata_row": 1160,
+      "file": "2014/MIDI-UNPROCESSED_04-05_R1_2014_MID--AUDIO_04_R1_2014_wav--3.midi",
+      "sha256": "cae50587893fc5f7acf6163539f9f0ffb01176252756fed5e73ccc4654edad29"
+    },
+    {
+      "metadata_row": 407,
+      "file": "2004/MIDI-Unprocessed_XP_14_R2_2004_01_ORIG_MID--AUDIO_14_R2_2004_03_Track03_wav.midi",
+      "sha256": "73e827947ea48a81de07c995da8cd8da09e4fda7bb0319f2646f7ecfcb42a7fc"
+    },
+    {
+      "metadata_row": 58,
+      "file": "2006/MIDI-Unprocessed_24_R1_2006_01-05_ORIG_MID--AUDIO_24_R1_2006_02_Track02_wav.midi",
+      "sha256": "7b63c9a504b5d088d114838981bcb7bd167860fc7375ef0e881408c81ee922a5"
+    },
+    {
+      "metadata_row": 1126,
+      "file": "2009/MIDI-Unprocessed_17_R1_2009_01-03_ORIG_MID--AUDIO_17_R1_2009_17_R1_2009_02_WAV.midi",
+      "sha256": "add83181283c44ec609006c40f8c1d097fd15ca7991ce6e94457640037183294"
+    },
+    {
+      "metadata_row": 1031,
+      "file": "2018/MIDI-Unprocessed_Recital1-3_MID--AUDIO_03_R1_2018_wav--1.midi",
+      "sha256": "b9626703d599f467b935cafbe197b11d3f0abb3428f1bfb3439a487d264d3403"
+    },
+    {
+      "metadata_row": 406,
+      "file": "2004/MIDI-Unprocessed_XP_14_R2_2004_01_ORIG_MID--AUDIO_14_R2_2004_02_Track02_wav.midi",
+      "sha256": "b7bd1a644cecd45afe758d580090c9b895c8022ed1a5b7d4cb9260da3a8f1067"
+    },
+    {
+      "metadata_row": 872,
+      "file": "2008/MIDI-Unprocessed_11_R1_2008_01-04_ORIG_MID--AUDIO_11_R1_2008_wav--3.midi",
+      "sha256": "2dfa47d56087650b0d8dd2370d04cb0950fbaa7fc67044e35b6a90223c500ad5"
+    },
+    {
+      "metadata_row": 587,
+      "file": "2011/MIDI-Unprocessed_13_R1_2011_MID--AUDIO_R1-D5_03_Track03_wav.midi",
+      "sha256": "7adc4d9174538ae86ac93cca85618a294bb2e899b4f2552f9cf50dead2cb9bad"
+    },
+    {
+      "metadata_row": 954,
+      "file": "2017/MIDI-Unprocessed_046_PIANO046_MID--AUDIO-split_07-06-17_Piano-e_2-02_wav--2.midi",
+      "sha256": "c048de2553b918f7ad2917f8d4fcaacb1b10ca6b4bee4bd9b518fe9f48577061"
+    },
+    {
+      "metadata_row": 1101,
+      "file": "2013/ORIG-MIDI_02_7_6_13_Group__MID--AUDIO_07_R1_2013_wav--2.midi",
+      "sha256": "ea64880531875edd23fbeb83374ab59f223817fd25c894ea1060128ccd2f7a51"
+    },
+    {
+      "metadata_row": 1186,
+      "file": "2015/MIDI-Unprocessed_R1_D2-13-20_mid--AUDIO-from_mp3_17_R1_2015_wav--3.midi",
+      "sha256": "a02f0ee1534b23d5cea4a2d319a47ad6fbd013833c652dd3ac00c8550f4513c1"
+    },
+    {
+      "metadata_row": 1046,
+      "file": "2004/MIDI-Unprocessed_XP_01_R1_2004_01-02_ORIG_MID--AUDIO_01_R1_2004_02_Track02_wav.midi",
+      "sha256": "a1d007e8fd6e75ae6cc8fe4ed00a78579987bd86f160eb177b794187c1848daf"
+    },
+    {
+      "metadata_row": 257,
+      "file": "2018/MIDI-Unprocessed_Recital9-11_MID--AUDIO_09_R1_2018_wav--4.midi",
+      "sha256": "5954eed78a05effc257c41efc6a25dcdd99022ddda0fd7526d1342170932f336"
+    },
+    {
+      "metadata_row": 72,
+      "file": "2015/MIDI-Unprocessed_R2_D2-12-13-15_mid--AUDIO-from_mp3_12_R2_2015_wav--3.midi",
+      "sha256": "5b51253639ac7cf20380977f522be9e2bb15c7d24121956a5966a15d113a34fd"
+    },
+    {
+      "metadata_row": 1221,
+      "file": "2014/MIDI-UNPROCESSED_04-05_R1_2014_MID--AUDIO_04_R1_2014_wav--4.midi",
+      "sha256": "59afda997e9d619cd9beb7518cab5951571ea6c63a0421e81c8eb5972ff41c1f"
+    },
+    {
+      "metadata_row": 891,
+      "file": "2013/ORIG-MIDI_01_7_8_13_Group__MID--AUDIO_07_R2_2013_wav--1.midi",
+      "sha256": "781ba457aead04cc725e497f71d39aad4407279ddb88bbbde06e523e58b4d12e"
+    },
+    {
+      "metadata_row": 116,
+      "file": "2008/MIDI-Unprocessed_10_R2_2008_01-05_ORIG_MID--AUDIO_10_R2_2008_wav--1.midi",
+      "sha256": "1fbc86c8f9f5f1b3c19e8c3da45337a7670b9251fe186d954e06fbeb3f8bec50"
+    },
+    {
+      "metadata_row": 545,
+      "file": "2017/MIDI-Unprocessed_042_PIANO042_MID--AUDIO-split_07-06-17_Piano-e_1-02_wav--2.midi",
+      "sha256": "95eb81512b6ee4fcb73e8615546351bc0e96e03833ceab69564c059019b5e043"
+    },
+    {
+      "metadata_row": 1198,
+      "file": "2017/MIDI-Unprocessed_060_PIANO060_MID--AUDIO-split_07-07-17_Piano-e_2-04_wav--2.midi",
+      "sha256": "b794ca67fba4c333725eb291f0e3220772d1d2186a33f76ae519b5395861fa74"
+    },
+    {
+      "metadata_row": 871,
+      "file": "2014/MIDI-UNPROCESSED_01-03_R1_2014_MID--AUDIO_01_R1_2014_wav--3.midi",
+      "sha256": "67303f5645e085803646b5740623c105e422638b66fa2e704b1cb987b2ffb006"
+    },
+    {
+      "metadata_row": 1148,
+      "file": "2006/MIDI-Unprocessed_23_R1_2006_01-05_ORIG_MID--AUDIO_23_R1_2006_04_Track04_wav.midi",
+      "sha256": "1e0d15d144366c9ea9857d2f31b7aa982547d8f35e49395858cc9a65205ed350"
+    },
+    {
+      "metadata_row": 1169,
+      "file": "2015/MIDI-Unprocessed_R2_D2-12-13-15_mid--AUDIO-from_mp3_15_R2_2015_wav--3.midi",
+      "sha256": "a12268dd4b352501d51a99d205c91346d224e8c9e05dcdbc78b673515d5bddfb"
+    },
+    {
+      "metadata_row": 1204,
+      "file": "2011/MIDI-Unprocessed_17_R3_2011_MID--AUDIO_R3-D6_04_Track04_wav.midi",
+      "sha256": "ac35ed0a012f54445dd572fb421c5908590217e95b49407a0a8f442160b509b8"
+    },
+    {
+      "metadata_row": 1014,
+      "file": "2018/MIDI-Unprocessed_Recital13-15_MID--AUDIO_14_R1_2018_wav--2.midi",
+      "sha256": "a6c1d5c0bff3fc750971d0562141cdfb622dadb5383fbe738b1a3da87caef765"
+    },
+    {
+      "metadata_row": 418,
+      "file": "2009/MIDI-Unprocessed_17_R2_2009_01_ORIG_MID--AUDIO_17_R2_2009_17_R2_2009_04_WAV.midi",
+      "sha256": "05d5b06d1b4022267455f06dcd6b3aaa624735418233b143f65a3516059b0c70"
+    },
+    {
+      "metadata_row": 375,
+      "file": "2014/MIDI-UNPROCESSED_04-07-08-10-12-15-17_R2_2014_MID--AUDIO_17_R2_2014_wav.midi",
+      "sha256": "c369217da7d4d3dd46c91dd3cc551090fd92e532219332275cf46e436018bd07"
+    },
+    {
+      "metadata_row": 349,
+      "file": "2015/MIDI-Unprocessed_R2_D2-12-13-15_mid--AUDIO-from_mp3_12_R2_2015_wav--2.midi",
+      "sha256": "f900d93004da8d74b856324942e7788c52ce23ef9f48226b7aaa09fdc3826192"
+    },
+    {
+      "metadata_row": 128,
+      "file": "2011/MIDI-Unprocessed_16_R1_2011_MID--AUDIO_R1-D6_15_Track15_wav.midi",
+      "sha256": "a5056ec36babc52172c8399d10614270fa1503664fc94e8ee3bb2c76da61b1f7"
+    },
+    {
+      "metadata_row": 283,
+      "file": "2017/MIDI-Unprocessed_055_PIANO055_MID--AUDIO-split_07-07-17_Piano-e_1-04_wav--3.midi",
+      "sha256": "5247697aa3470062613b1df68a8ceab7216dffc5f3b7d5773e56c48646cc93e6"
+    },
+    {
+      "metadata_row": 1089,
+      "file": "2011/MIDI-Unprocessed_21_R1_2011_MID--AUDIO_R1-D8_10_Track10_wav.midi",
+      "sha256": "028b808b63ba4a875d814f463ce869d3ea5f538c40528fcffb9968c5b64ff33d"
+    },
+    {
+      "metadata_row": 814,
+      "file": "2008/MIDI-Unprocessed_16_R1_2008_01-04_ORIG_MID--AUDIO_16_R1_2008_wav--1.midi",
+      "sha256": "0e868f7024444eaf34f02b8a72c40d11ffeda9f09a4765d30e51607d52de3d5f"
+    },
+    {
+      "metadata_row": 786,
+      "file": "2013/ORIG-MIDI_02_7_6_13_Group__MID--AUDIO_05_R1_2013_wav--1.midi",
+      "sha256": "6362155b81a8725f8cdcf62951eec2b3c1c3b1c9e3aebb610be0d791009baf46"
+    },
+    {
+      "metadata_row": 396,
+      "file": "2009/MIDI-Unprocessed_21_R2_2009_01_ORIG_MID--AUDIO_21_R2_2009_21_R2_2009_02_WAV.midi",
+      "sha256": "94632df3be859d3ad59840b57961bcc8949ede52c41c26c21942e5b288712f59"
+    },
+    {
+      "metadata_row": 398,
+      "file": "2009/MIDI-Unprocessed_21_R2_2009_01_ORIG_MID--AUDIO_21_R2_2009_21_R2_2009_04_WAV.midi",
+      "sha256": "b62840f97f7bbf979cfcb7b8c5dbd0a734610fbd21240a30e32b8bb12c982730"
+    }
+  ],
+  "remaining_files": 1223,
+  "method": "Individual symbolic interpretation. Original three: complete grouped onset/pitch sequence plus detailed passages. Additional 50: full-file decoding and structural maps, sampled note-level passages, adaptive boundary/held-note/ending checks; not exhaustive note-by-note analysis. No audio or score comparison. No automatically generated musical conclusions.",
+  "metadata_sha256": "cb88a64a12971a995dd41852aa3a33879501cf70d01b9a6feb637f4ad8d8ddff",
+  "batches": [
+    {
+      "batch": 1,
+      "metadata_rows": [
+        715,
+        555,
+        45
+      ]
+    },
+    {
+      "batch": 2,
+      "selection": "Uniform random sample without replacement from all 1273 previously unreviewed metadata rows, in CSV order. Python random.Random(seed).sample(population, 50).",
+      "seed": 20260921,
+      "metadata_rows": [
+        496,
+        76,
+        391,
+        160,
+        94,
+        323,
+        779,
+        717,
+        386,
+        679,
+        671,
+        145,
+        735,
+        589,
+        143,
+        833,
+        1160,
+        407,
+        58,
+        1126,
+        1031,
+        406,
+        872,
+        587,
+        954,
+        1101,
+        1186,
+        1046,
+        257,
+        72,
+        1221,
+        891,
+        116,
+        545,
+        1198,
+        871,
+        1148,
+        1169,
+        1204,
+        1014,
+        418,
+        375,
+        349,
+        128,
+        283,
+        1089,
+        814,
+        786,
+        396,
+        398
+      ],
+      "performances": 50,
+      "metadata_duration_seconds": 29703.6036198413,
+      "decoded_note_pairs": 285798,
+      "composer_labels": 14,
+      "split_counts": {
+        "train": 37,
+        "validation": 7,
+        "test": 6
+      },
+      "inspection": "For every file: 12 consecutive structural windows; six distributed excerpts of up to eight onset groups; up to 12 groups around largest onset gap; last four groups with velocities/key durations; six groups after an interior held-note anchor. Additional focused checks for Beethoven Op.31 No.1 timing, Chasse-neige layering, Beethoven Op.109 return, and paired Chopin Op.25 No.11 entrances.",
+      "note_pairing_issues": 0
+    }
+  ],
+  "state_purpose": "Compact guidance for sequential pitch/duration selection with 10-note context; dataset review provenance stays in this checkpoint."
+}
