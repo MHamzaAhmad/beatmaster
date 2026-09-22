@@ -82,8 +82,6 @@ pub async fn generate_song(client: &JevClient, total_duration: u32) -> Result<So
             &velocity_options,
         )?;
 
-        println!("{}", serde_json::to_string_pretty(&note)?);
-
         covered_duration += note.duration;
         song.notes.push(note);
         song.tokens += response.usage.input_tokens;
